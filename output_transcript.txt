@@ -1,0 +1,13 @@
+$ python3 solution.py --text "Certificate: C-001"
+TEXT: 'Certificate: C-001' SHA-256: c7d5838d291815b47e2fae7de3567bae78f4285b289d249144b054241b0c2670
+ONE-CHAR CHANGE SHA-256: b81efaa547d5e88567e94b0c81adf4dc444ffcda4d639eb540cc3027b00530f6
+DIFFERENT HASH BITS: 132 out of 256
+TRANSACTIONS: ['issue C-001', 'issue C-002', 'revoke C-001', 'issue C-003']
+MERKLE LEAVES: 4
+MERKLE ROOT: de30aa76ab200d1c7ecfe8f7daae63dae940cf4ad6562691054349d8e23d3b2f
+MERKLE ROOT AFTER EDIT: 6b4ac8a7a5d6fe69decdff429582dd9fd242f014ba4ea2f6551ad2ff1515fe3d
+COMPARE the saved file with: sha256sum hash_sample.txt
+PASS: input changes change hashes and Merkle commitments.
+
+$ sha256sum hash_sample.txt
+c7d5838d291815b47e2fae7de3567bae78f4285b289d249144b054241b0c2670  hash_sample.txt
